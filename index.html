@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yassine Amraoui — Ingeniero Mecánico & Industrial</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #060b14;
+      color: #e2e8f0;
+      background-image:
+        linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #0f172a !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-500 selection:text-slate-950">
+
+  <!-- Barra de navegación -->
+  <header class="sticky top-0 z-40 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3 shrink-0">
+        <div class="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-400/40 flex items-center justify-center font-mono font-bold text-sky-400 text-sm">
+          YA
+        </div>
+        <div class="leading-tight whitespace-nowrap">
+          <div class="font-bold text-white text-base tracking-tight">Yassine Amraoui</div>
+          <div class="font-mono text-[11px] text-slate-400 tracking-wider">ING. INDUSTRIAL</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm text-slate-300 whitespace-nowrap">
+        <a href="#inicio" class="hover:text-sky-400 transition-colors">Inicio</a>
+        <a href="#trayectoria" class="hover:text-sky-400 transition-colors">Trayectoria</a>
+        <a href="#obras" class="hover:text-sky-400 transition-colors">Obras</a>
+        <a href="#mecanicos" class="hover:text-sky-400 transition-colors">Proyectos Mecánicos</a>
+        <a href="#automatizacion" class="hover:text-sky-400 transition-colors">Automatización</a>
+        <a href="#formacion" class="hover:text-sky-400 transition-colors">Formación</a>
+        <a href="#stack" class="hover:text-sky-400 transition-colors">Stack</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <button onclick="document.getElementById('cvModal').classList.remove('hidden')" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-slate-700 hover:border-sky-400/60 text-xs font-mono text-slate-200 transition-all whitespace-nowrap">
+          Vista CV / PDF
+        </button>
+        <a href="#contacto" class="px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition-all whitespace-nowrap">
+          Contactar
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6">
+
+    <!-- Hero -->
+    <section id="inicio" class="py-16 md:py-24 border-b border-slate-800/70">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 font-mono text-xs mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        DISPONIBLE PARA PROYECTOS ESTRUCTURALES E INDUSTRIALES · LLEIDA
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight leading-[1.1] max-w-4xl">
+        Ingeniería Estructural, <span class="text-sky-400">Diseño Mecánico</span> y Automatización de Procesos.
+      </h1>
+
+      <p class="mt-6 text-lg text-slate-300 max-w-3xl leading-relaxed">
+        Graduado en <strong class="text-white">Ingeniería Mecánica</strong> y estudiante del <strong class="text-white">Máster en Ingeniería Industrial (UdL)</strong>. Profesional con alta capacidad analítica, perfil resolutivo y orientación a la mejora continua, especializado en cálculo y diseño de elementos prefabricados de hormigón, desarrollo de proyectos industriales y creación de herramientas de automatización para optimizar tiempos técnicos y productivos.
+      </p>
+
+      <!-- 4 Aptitudes Generales -->
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-sky-500/40 transition-all">
+          <div class="font-mono text-xs text-sky-400 mb-2">01 // APTITUD</div>
+          <div class="font-bold text-white text-base">Diseño mecánico estructural</div>
+          <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">Cálculo resistente, modelado paramétrico 3D y dimensionamiento de componentes y estructuras.</p>
+        </div>
+        <div class="p-5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-sky-500/40 transition-all">
+          <div class="font-mono text-xs text-sky-400 mb-2">02 // APTITUD</div>
+          <div class="font-bold text-white text-base">Proyectos industriales en construcción</div>
+          <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">Elementos prefabricados de hormigón, puentes, naves industriales y edificación comercial.</p>
+        </div>
+        <div class="p-5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-sky-500/40 transition-all">
+          <div class="font-mono text-xs text-sky-400 mb-2">03 // APTITUD</div>
+          <div class="font-bold text-white text-base">Gestión de proyectos</div>
+          <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">Validación técnica, coordinación entre oficina técnica, fábrica y seguimiento en obra.</p>
+        </div>
+        <div class="p-5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-sky-500/40 transition-all">
+          <div class="font-mono text-xs text-sky-400 mb-2">04 // APTITUD</div>
+          <div class="font-bold text-white text-base">Automatización de procesos</div>
+          <p class="mt-1.5 text-xs text-slate-400 leading-relaxed">Macros VBA, Python, flujos CAD automatizados e integración de herramientas con IA.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 // Trayectoria Profesional -->
+    <section id="trayectoria" class="py-16 md:py-20 border-b border-slate-800/70">
+      <div class="font-mono text-xs text-sky-400 tracking-wider uppercase mb-2">01 // Trayectoria Profesional</div>
+      <h2 class="text-3xl font-bold text-white mb-10">Experiencia en Ingeniería</h2>
+
+      <div class="space-y-8 border-l-2 border-slate-800 pl-6 ml-2">
+
+        <!-- Prefabricats Pujol -->
+        <div class="relative bg-slate-900/70 border border-slate-800 rounded-xl p-6 sm:p-8">
+          <span class="absolute -left-[33px] top-8 w-4 h-4 rounded-full bg-sky-500 border-4 border-slate-950"></span>
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Ingeniero de Proyectos</h3>
+              <div class="text-sky-400 font-medium">Prefabricats Pujol (Grup Pujol) · Lleida</div>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 font-mono text-xs text-sky-300">
+              Feb. 2026 – Actualidad
+            </span>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-300 list-disc pl-5">
+            <li>Diseño y cálculo de elementos prefabricados (vigas, placas alveolares, pilares, forjados, obra civil, naves industriales).</li>
+            <li>Análisis estructural y de esfuerzos en puentes prefabricados.</li>
+            <li>Preparación de documentación técnica para producción y obra (cumplimiento de la normativa aplicable a los proyectos).</li>
+            <li>Gestión, revisión y validación de proyectos para la puesta en marcha de la producción.</li>
+            <li>Colaboración en la mejora y automatización de procesos productivos (detección de cuellos de botella y análisis de soluciones).</li>
+            <li>Asistencia en el seguimiento técnico de obra (apoyo a responsables de proyecto, comerciales u operarios de fábrica).</li>
+          </ul>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-slate-950 border border-slate-800 font-mono text-xs text-sky-400">ALLPLAN</span>
+            <span class="px-2.5 py-1 rounded bg-slate-950 border border-slate-800 font-mono text-xs text-sky-400">IBM</span>
+            <span class="px-2.5 py-1 rounded bg-slate-950 border border-slate-800 font-mono text-xs text-sky-400">AutoCAD</span>
+            <span class="px-2.5 py-1 rounded bg-slate-950 border border-slate-800 font-mono text-xs text-sky-400">CivileStudio</span>
+          </div>
+        </div>
+
+        <!-- CUBAS SEGRE -->
+        <div class="relative bg-slate-900/70 border border-slate-800 rounded-xl p-6 sm:p-8">
+          <span class="absolute -left-[33px] top-8 w-4 h-4 rounded-full bg-slate-600 border-4 border-slate-950"></span>
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Ingeniero Mecánico</h3>
+              <div class="text-sky-400 font-medium">CUBAS SEGRE, S.L. · Lérida, Cataluña (Jornada completa · Presencial)</div>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-slate-800 font-mono text-xs text-slate-300">
+              Jul. 2025 – Oct. 2025 · 4 meses
+            </span>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-300 list-disc pl-5">
+            <li>Apoyo en el diseño y cálculo de estructuras metálicas, depósitos a presión e instalaciones industriales.</li>
+            <li>Uso avanzado de SolidWorks y AutoCAD para modelado 3D, planos y esquemas técnicos.</li>
+            <li>Análisis del comportamiento estructural, evaluación de cargas y estudios de resistencia de materiales.</li>
+            <li>Colaboración en el desarrollo y seguimiento de proyectos de instalaciones mecánicas y estructurales.</li>
+            <li>Participación en la coordinación de pequeños equipos y revisión de documentación técnica y normativa aplicable.</li>
+          </ul>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-slate-950 border border-slate-800 font-mono text-xs text-slate-300">SolidWorks</span>
+            <span class="px-2.5 py-1 rounded bg-slate-950 border border-slate-800 font-mono text-xs text-slate-300">AutoCAD</span>
+            <span class="px-2.5 py-1 rounded bg-slate-950 border border-slate-800 font-mono text-xs text-slate-300">Depósitos a Presión</span>
+            <span class="px-2.5 py-1 rounded bg-slate-950 border border-slate-800 font-mono text-xs text-slate-300">Estructuras Metálicas</span>
+          </div>
+        </div>
+
+        <!-- Rodi Motor Services -->
+        <div class="relative bg-slate-900/70 border border-slate-800 rounded-xl p-6 sm:p-8">
+          <span class="absolute -left-[33px] top-8 w-4 h-4 rounded-full bg-slate-600 border-4 border-slate-950"></span>
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Soporte Técnico de Maquinaria y Gestión Operativa</h3>
+              <div class="text-sky-400 font-medium">Rodi Motor Services · Central Lleida</div>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-slate-800 font-mono text-xs text-slate-300">
+              2025 – 2026
+            </span>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-300 list-disc pl-5">
+            <li>Gestión de incidencias y ticketing técnico para una red de más de 200 talleres mecánicos.</li>
+            <li>Administración de plataformas de control de maquinaria, bases de datos de proveedores y órdenes de compra.</li>
+            <li>Elaboración de informes técnicos de equipamiento de vulcanizado y comparativas hidráulicas de elevadores de tijera.</li>
+          </ul>
+        </div>
+
+        <!-- Trabajos de Vocación -->
+        <div class="relative bg-slate-900/70 border border-slate-800 rounded-xl p-6 sm:p-8">
+          <span class="absolute -left-[33px] top-8 w-4 h-4 rounded-full bg-emerald-500 border-4 border-slate-950"></span>
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+            <div>
+              <h3 class="text-xl font-bold text-white">Trabajos de Vocación · Automatización con IA y Desarrollo Técnico</h3>
+              <div class="text-emerald-400 font-medium">Iniciativas Propias de Ingeniería y Optimización</div>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 font-mono text-xs text-emerald-300">
+              Continuo
+            </span>
+          </div>
+          <ul class="space-y-2.5 text-sm text-slate-300 list-disc pl-5">
+            <li>Desarrollo de flujos de automatización apoyados en Inteligencia Artificial para acelerar el análisis técnico, generación de scripts y estructuración de datos de ingeniería.</li>
+            <li>Creación de macros en Excel VBA y scripts en Python (<code class="text-sky-400">ezdxf</code>) para automatizar planos en AutoCAD y mediciones estructurales.</li>
+            <li>Programación de rutinas de cálculo termodinámico y técnico en HP Prime (PPL) y desarrollo de herramientas web interactivas.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 02 // Obras Estructurales -->
+    <section id="obras" class="py-16 md:py-20 border-b border-slate-800/70">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+        <div>
+          <div class="font-mono text-xs text-sky-400 tracking-wider uppercase mb-2">02 // Obras Estructurales</div>
+          <h2 class="text-3xl font-bold text-white">Proyectos Ejecutados con Prefabricats Pujol</h2>
+        </div>
+        <div class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-700/80 text-xs text-slate-300 font-mono">
+          * Muestra representativa de algunos de los proyectos en los que he participado
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- Obra 1: La Massana -->
+        <article class="bg-slate-900/80 border border-slate-800 rounded-xl overflow-hidden flex flex-col hover:border-sky-500/50 transition-all">
+          <div class="relative aspect-video bg-slate-950 overflow-hidden">
+            <img src="lamassana.png" alt="Variante de La Massana" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono uppercase bg-slate-950/90 text-sky-400 border border-sky-500/30 rounded">
+              Obra Pública
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-mono text-slate-400 mb-2">29/07/2026 · Andorra</div>
+              <h3 class="text-lg font-bold text-white mb-2">Variante de La Massana</h3>
+              <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                Cálculo estructural, análisis de esfuerzos y documentación técnica de vigas pretensadas de hormigón para paso fluvial en infraestructura viaria.
+              </p>
+            </div>
+            <a href="https://www.prefabricatspujol.com/es/suministro-de-vigas-para-la-variante-de-la-massana/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-mono text-sky-400 hover:text-sky-300">
+              Ver publicación oficial en Pujol ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Obra 2: Almassora -->
+        <article class="bg-slate-900/80 border border-slate-800 rounded-xl overflow-hidden flex flex-col hover:border-sky-500/50 transition-all">
+          <div class="relative aspect-video bg-slate-950 overflow-hidden">
+            <img src="Basicfit.png" alt="Complejo comercial en Almassora" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono uppercase bg-slate-950/90 text-sky-400 border border-sky-500/30 rounded">
+              Nave Industrial
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-mono text-slate-400 mb-2">22/07/2026 · Castellón</div>
+              <h3 class="text-lg font-bold text-white mb-2">Complejo Comercial en Almassora</h3>
+              <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                Desarrollo y validación de estructura prefabricada de hormigón (pilares, vigas y cerramientos) para superficie comercial de gran formato.
+              </p>
+            </div>
+            <a href="https://www.prefabricatspujol.com/es/pujol-ejecuta-la-estructura-prefabricada-de-un-nuevo-complejo-comercial-en-almassora-castellon/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-mono text-sky-400 hover:text-sky-300">
+              Ver publicación oficial en Pujol ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Obra 3: Revlon -->
+        <article class="bg-slate-900/80 border border-slate-800 rounded-xl overflow-hidden flex flex-col hover:border-sky-500/50 transition-all">
+          <div class="relative aspect-video bg-slate-950 overflow-hidden">
+            <img src="Nave2.png" alt="Plataforma logística de Revlon en el Alt Camp" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono uppercase bg-slate-950/90 text-sky-400 border border-sky-500/30 rounded">
+              Nave Industrial
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-mono text-slate-400 mb-2">17/06/2026 · Alt Camp</div>
+              <h3 class="text-lg font-bold text-white mb-2">Plataforma Logística de Revlon</h3>
+              <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                Soluciones prefabricadas de hormigón, forjados alveolares de alta capacidad portante y coordinación técnica para planta logística industrial.
+              </p>
+            </div>
+            <a href="https://www.prefabricatspujol.com/es/soluciones-prefabricadas-de-pujol-para-revlon/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-mono text-sky-400 hover:text-sky-300">
+              Ver publicación oficial en Pujol ↗
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 03 // Proyectos Mecánicos -->
+    <section id="mecanicos" class="py-16 md:py-20 border-b border-slate-800/70">
+      <div class="font-mono text-xs text-sky-400 tracking-wider uppercase mb-2">03 // Proyectos Mecánicos</div>
+      <h2 class="text-3xl font-bold text-white mb-10">Fabricación CAM y Diseño Paramétrico</h2>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- Proyecto Mecánico 1: CAM -->
+        <article class="bg-slate-900/80 border border-slate-800 rounded-xl overflow-hidden flex flex-col">
+          <div class="relative aspect-video bg-slate-950 overflow-hidden">
+            <img src="cnc.png" alt="Simulación de mecanizado CNC en entornos CAM" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono bg-slate-950/90 text-sky-400 border border-sky-500/30 rounded">
+              SolidWorks CAM · Creo Parametric
+            </span>
+          </div>
+          <div class="p-6 sm:p-8 flex-1">
+            <h3 class="text-xl font-bold text-white mb-3">Simulación de Mecanizado CNC en Entornos CAM</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              Simulación integral del proceso de fabricación de piezas mediante entornos CAM (SolidWorks CAM y Creo Parametric): definición de trayectorias, selección de herramientas, materiales, estimación de tiempos y detección de posibles colisiones antes de mecanizar una sola pieza.
+            </p>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              A partir de la validación visual, el sistema genera automáticamente el código listo para exportar a máquina CNC, conectando directamente diseño y producción mientras se reducen errores, costes y tiempos de puesta en marcha.
+            </p>
+          </div>
+        </article>
+
+        <!-- Proyecto Mecánico 2: Diseño Paramétrico Cubas Segre -->
+        <article class="bg-slate-900/80 border border-slate-800 rounded-xl overflow-hidden flex flex-col">
+          <div class="relative aspect-video bg-slate-950 overflow-hidden">
+            <img src="cubas.png" alt="Diseño paramétrico en SolidWorks - Cubas Segre" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 text-xs font-mono bg-slate-950/90 text-emerald-400 border border-emerald-500/30 rounded">
+              SolidWorks · Cubas Segre
+            </span>
+          </div>
+          <div class="p-6 sm:p-8 flex-1">
+            <h3 class="text-xl font-bold text-white mb-3">Diseño Paramétrico de Cuba en SolidWorks (Cubas Segre)</h3>
+            <p class="text-sm text-slate-300 leading-relaxed mb-3">
+              Desarrollo de un modelo de cuba completamente parametrizado gobernado mediante tablas de diseño y ecuaciones. La estructura y sus subconjuntos se adaptan automáticamente a los parámetros de entrada (longitudes, número de separadores, disposición de componentes y espesores).
+            </p>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Una única configuración maestra capaz de generar múltiples variantes constructivas, optimizando drásticamente los tiempos de oficina técnica y eliminando errores en modificaciones.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 04 // Automatización -->
+    <section id="automatizacion" class="py-16 md:py-20 border-b border-slate-800/70">
+      <div class="font-mono text-xs text-sky-400 tracking-wider uppercase mb-2">04 // Automatización e Ingeniería Aplicada</div>
+      <h2 class="text-3xl font-bold text-white mb-10">Herramientas y Flujos Desarrollados</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-xl bg-slate-900/70 border border-slate-800">
+          <div class="font-mono text-xs text-sky-400 mb-2">EXCEL VBA + AUTOCAD</div>
+          <h3 class="text-lg font-bold text-white mb-2">Generación Automatizada de Planos</h3>
+          <p class="text-sm text-slate-300">Conexión directa entre bases de datos de cálculo y AutoCAD mediante macros VBA, reduciendo tiempos de delineación repetitiva de días a minutos.</p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-900/70 border border-slate-800">
+          <div class="font-mono text-xs text-sky-400 mb-2">PYTHON · EZDXF</div>
+          <h3 class="text-lg font-bold text-white mb-2">Generación Programática de Planos CAD</h3>
+          <p class="text-sm text-slate-300">Scripts en Python para generar geometría estructural y arquitectónica en formato DXF a partir de parámetros constructivos.</p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-900/70 border border-slate-800">
+          <div class="font-mono text-xs text-sky-400 mb-2">CÁLCULO ESTRUCTURAL · VBA</div>
+          <h3 class="text-lg font-bold text-white mb-2">Dimensionamiento de Armaduras y Presupuestos</h3>
+          <p class="text-sm text-slate-300">Herramienta de cálculo de armadura longitudinal, estribos y estimación de costes según solicitaciones estructurales.</p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-900/70 border border-slate-800">
+          <div class="font-mono text-xs text-sky-400 mb-2">IA & PROGRAMACIÓN TÉCNICA</div>
+          <h3 class="text-lg font-bold text-white mb-2">Flujos Asistidos por IA y Solvers</h3>
+          <p class="text-sm text-slate-300">Integración de flujos de automatización con IA para procesamiento de documentación técnica y desarrollo de programas en PPL (HP Prime).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 // Formación -->
+    <section id="formacion" class="py-16 md:py-20 border-b border-slate-800/70">
+      <div class="font-mono text-xs text-sky-400 tracking-wider uppercase mb-2">05 // Formación Académica</div>
+      <h2 class="text-3xl font-bold text-white mb-10">Titulación Universitaria</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-xl bg-slate-900/70 border border-slate-800">
+          <div class="font-mono text-xs text-sky-400 mb-1">EN CURSO · UNIVERSITAT DE LLEIDA</div>
+          <h3 class="text-lg font-bold text-white">Máster Universitario en Ingeniería Industrial</h3>
+          <p class="mt-2 text-sm text-slate-300">Especialización multidisciplinar en proyectos industriales, instalaciones, sistemas eléctricos, energía, climatización, normativa CTE y organización industrial.</p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-900/70 border border-slate-800">
+          <div class="font-mono text-xs text-slate-400 mb-1">TITULADO · UNIVERSITAT DE LLEIDA</div>
+          <h3 class="text-lg font-bold text-white">Grado en Ingeniería Mecánica</h3>
+          <p class="mt-2 text-sm text-slate-300">Formación sólida en resistencia de materiales, cálculo de estructuras, diseño de máquinas, fabricación mecánica y sistemas fluidomecánicos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 // Stack Técnico -->
+    <section id="stack" class="py-16 md:py-20 border-b border-slate-800/70">
+      <div class="font-mono text-xs text-sky-400 tracking-wider uppercase mb-2">06 // Herramientas</div>
+      <h2 class="text-3xl font-bold text-white mb-8">Stack Técnico y Software</h2>
+      <div class="flex flex-wrap gap-3 font-mono text-xs">
+        <span class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-sky-300">ALLPLAN</span>
+        <span class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-sky-300">AutoCAD</span>
+        <span class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-sky-300">CivileStudio</span>
+        <span class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-sky-300">IBM</span>
+        <span class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-emerald-300">SolidWorks & CAM</span>
+        <span class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-emerald-300">Creo Parametric</span>
+        <span class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-200">Excel VBA</span>
+        <span class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-200">Python (ezdxf)</span>
+        <span class="px-3.5 py-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-200">Automatización IA</span>
+      </div>
+    </section>
+
+    <!-- 07 // Contacto -->
+    <section id="contacto" class="py-16 md:py-24">
+      <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+        <div>
+          <div class="font-mono text-xs text-sky-400 uppercase mb-2">07 // Contacto Directo</div>
+          <h2 class="text-3xl font-bold text-white mb-3">¿Hablamos sobre un proyecto?</h2>
+          <p class="text-slate-300 text-sm max-w-xl">
+            Disponible para colaborar en proyectos de ingeniería estructural, diseño mecánico, oficina técnica o automatización de procesos industriales.
+          </p>
+          <div class="mt-4 font-mono text-sm text-sky-400">yamraoa16@gmail.com</div>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="mailto:yamraoa16@gmail.com" class="px-6 py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition-all">
+            Enviar correo
+          </a>
+          <button onclick="navigator.clipboard.writeText('yamraoa16@gmail.com'); this.innerText='¡Correo copiado!'; setTimeout(()=>this.innerText='Copiar email',2000)" class="px-5 py-3 rounded-xl border border-slate-700 hover:border-sky-400 text-slate-200 font-mono text-xs transition-all">
+            Copiar email
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs font-mono text-slate-500 no-print">
+    © 2026 Yassine Amraoui · Ingeniero Mecánico & Máster en Ingeniería Industrial · yamraoa16@gmail.com
+  </footer>
+
+  <!-- Modal Vista Previa CV -->
+  <div id="cvModal" class="hidden fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-sm overflow-y-auto p-4 sm:p-8">
+    <div class="max-w-3xl mx-auto bg-white text-slate-900 rounded-xl p-8 sm:p-10 shadow-2xl">
+      <div class="flex justify-between items-start border-b border-slate-200 pb-6 mb-6 no-print">
+        <span class="font-mono text-xs text-slate-500">VISTA PREVIA DE CURRÍCULUM EJECUTIVO</span>
+        <div class="flex gap-2">
+          <button onclick="window.print()" class="px-4 py-1.5 rounded bg-sky-600 text-white text-xs font-semibold">Imprimir / Guardar PDF</button>
+          <button onclick="document.getElementById('cvModal').classList.add('hidden')" class="px-3 py-1.5 rounded bg-slate-200 text-slate-800 text-xs font-semibold">Cerrar</button>
+        </div>
+      </div>
+      <h1 class="text-2xl font-extrabold text-slate-900">Yassine Amraoui</h1>
+      <p class="text-sm text-sky-700 font-semibold">Ingeniero Mecánico · Máster en Ingeniería Industrial (UdL)</p>
+      <p class="text-xs text-slate-500 mt-1">Lleida, Cataluña · yamraoa16@gmail.com</p>
+      <hr class="my-4 border-slate-200">
+      <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Experiencia Profesional</h2>
+      <div class="mb-4 text-xs space-y-3">
+        <div>
+          <div class="font-bold text-slate-900">Ingeniero de Proyectos — Prefabricats Pujol (Feb. 2026 – Actualidad)</div>
+          <p class="text-slate-600">Diseño y cálculo de elementos prefabricados y puentes, documentación normativa para producción y obra, validación técnica y automatización de procesos (ALLPLAN, IBM, AutoCAD, CivileStudio).</p>
+        </div>
+        <div>
+          <div class="font-bold text-slate-900">Ingeniero Mecánico — CUBAS SEGRE, S.L. (Jul. 2025 – Oct. 2025)</div>
+          <p class="text-slate-600">Diseño y cálculo de estructuras metálicas, depósitos a presión e instalaciones industriales con SolidWorks y AutoCAD.</p>
+        </div>
+        <div>
+          <div class="font-bold text-slate-900">Soporte Técnico de Maquinaria — Rodi Motor Services (2025 – 2026)</div>
+          <p class="text-slate-600">Gestión técnica de maquinaria para +200 talleres, control de proveedores e informes hidráulicos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
